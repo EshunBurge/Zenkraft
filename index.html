@@ -1,32 +1,24 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-motion="full" data-contrast="normal" data-mascot="on">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zenkraft: learn without the pressure</title>
-  <meta name="description" content="An AI learning space with no timers, no streaks and no penalties.">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zenkraft</title>
+<meta name="description" content="A calm, adaptive tutor. Add what you are studying and learn it one clear step at a time.">
+<meta name="theme-color" content="#EDF5FA">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preload" href="vendor/fonts/lora-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="bar">
-    <button class="brand" id="brand" aria-label="Zenkraft home">
-      <span class="brand-orb" aria-hidden="true"></span> Zenkraft
-    </button>
-    <button class="ghost" id="breatheBtn">Take a breath</button>
-  </header>
-
-  <main id="main" tabindex="-1"></main>
-
-  <div id="breathe" class="breathe" hidden role="dialog" aria-label="Breathing pause">
-    <div class="breathe-orb" aria-hidden="true"></div>
-    <p class="breathe-word" id="breatheWord" aria-live="polite">Breathe in</p>
-    <button class="ghost" id="breatheClose">I'm ready to go back</button>
-  </div>
-
-  <script src="engine.js"></script>
-  <script src="sample.js"></script>
-  <script src="storage.js"></script>
-  <script src="app.js"></script>
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="app" aria-live="off"><div class="gen-state" style="min-height:100vh;align-content:center"><span class="spinner-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr-only">Loading Zenkraft</span></div></div>
+<div class="toast-host" id="toasts" role="status" aria-live="polite"></div>
+<noscript><p style="padding:2rem;font-family:sans-serif">Zenkraft needs JavaScript to run.</p></noscript>
+<script src="config.js"></script>
+<script type="module" src="js/main.js"></script>
 </body>
 </html>

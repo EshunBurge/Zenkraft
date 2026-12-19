@@ -1,0 +1,15 @@
+{
+  "name": "zenkraft-tools",
+  "private": true,
+  "description": "Dev tooling only. Builds the vendor/ folder. The deployed app has no Node build step.",
+  "type": "module",
+  "scripts": { "vendor": "node build-vendor.mjs" },
+  "devDependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/lora": "^5.1.0",
+    "esbuild": "^0.24.0",
+    "firebase": "^10.14.0",
+    "katex": "^0.16.11",
+    "lucide-static": "^0.460.0"
+  }
+}

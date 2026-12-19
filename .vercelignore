@@ -1,0 +1,7 @@
+tests/
+tools/
+docs/
+node_modules/
+*.md
+!README.md
+.env
