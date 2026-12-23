@@ -38,3 +38,4 @@ code { font: .92em ui-monospace, SFMono-Regular, Menlo, monospace; background: v
 .math-block { overflow-x: auto; padding: .4em 0; } .katex { font-size: 1.06em; }
 .rt-h { font-weight: 600; margin-top: .6em; }
 ul, ol { margin: 0 0 .8em; padding-left: 1.3em; } li + li { margin-top: .25em; }
+[hidden] { display: none !important; }
